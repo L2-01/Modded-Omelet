@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "luminous_nether:item/glider_spawn_egg"
+  }
+}

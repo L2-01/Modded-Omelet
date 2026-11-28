@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/spawn_egg",
+  "textures": {
+    "egg": "spider-overhaul:item/savanna_spider_spawn_egg"
+  }
+}

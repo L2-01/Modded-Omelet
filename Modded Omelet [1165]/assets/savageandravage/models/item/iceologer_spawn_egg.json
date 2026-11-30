@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/spawn_egg",  
+  "textures": {
+    "egg": "savageandravage:item/iceologer_spawn_egg"
+  }
+}

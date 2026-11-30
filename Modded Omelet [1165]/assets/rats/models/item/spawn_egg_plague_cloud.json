@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/spawn_egg",
+  "textures": {
+    "egg": "rats:item/plague_cloud_spawn_egg"
+  }
+}

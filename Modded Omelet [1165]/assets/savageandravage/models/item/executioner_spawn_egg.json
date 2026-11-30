@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/spawn_egg",  
+  "textures": {
+    "egg": "savageandravage:item/executioner_spawn_egg"
+  }
+}

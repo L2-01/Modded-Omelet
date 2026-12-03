@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/spawn_egg",  
+  "textures": {
+    "egg": "faunify:item/beefly_spawn_egg"
+  }
+}

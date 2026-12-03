@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/spawn_egg",  
+  "textures": {
+    "egg": "bountiful_critters:item/blunt_headed_tree_snake_spawn_egg"
+  }
+}

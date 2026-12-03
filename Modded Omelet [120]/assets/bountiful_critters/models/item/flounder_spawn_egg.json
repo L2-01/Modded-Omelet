@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/spawn_egg",  
+  "textures": {
+    "egg": "bountiful_critters:item/flounder_spawn_egg"
+  }
+}

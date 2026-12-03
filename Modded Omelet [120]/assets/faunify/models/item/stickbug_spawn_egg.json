@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/spawn_egg",  
+  "textures": {
+    "egg": "faunify:item/stickbug_spawn_egg"
+  }
+}

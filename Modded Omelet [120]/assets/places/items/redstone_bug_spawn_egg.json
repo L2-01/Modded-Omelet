@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "places:item/redstone_bug_spawn_egg"
+  }
+}

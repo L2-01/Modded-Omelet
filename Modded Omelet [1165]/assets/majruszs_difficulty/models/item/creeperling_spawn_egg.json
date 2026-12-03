@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/spawn_egg",
+  "textures": {
+    "egg": "majruszs_difficulty:item/creeperling_spawn_egg"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "netherexp:item/wisp_spawn_egg"
+  }
+}

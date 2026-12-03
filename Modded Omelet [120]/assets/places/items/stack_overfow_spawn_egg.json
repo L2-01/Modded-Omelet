@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "places:item/stack_overfow_spawn_egg"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/spawn_egg",  
+  "textures": {
+    "egg": "bountiful_critters:item/humpback_whale_spawn_egg"
+  }
+}

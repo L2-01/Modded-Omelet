@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/spawn_egg",  
+  "textures": {
+    "egg": "goetyhostility:item/inferno_spawn_egg"
+  }
+}

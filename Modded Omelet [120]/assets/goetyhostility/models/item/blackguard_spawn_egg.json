@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/spawn_egg",  
+  "textures": {
+    "egg": "goetyhostility:item/blackguard_spawn_egg"
+  }
+}

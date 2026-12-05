@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/spawn_egg",  
+  "textures": {
+    "egg": "the_great_outdoors:item/grey_whale_spawn_egg"
+  }
+}

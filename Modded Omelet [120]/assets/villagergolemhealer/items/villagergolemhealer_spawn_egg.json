@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "villagergolemhealer:item/villagergolemhealer_spawn_egg"
+  }
+}

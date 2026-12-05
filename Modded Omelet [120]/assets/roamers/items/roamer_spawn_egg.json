@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "roamers:item/roamer_spawn_egg"
+  }
+}

@@ -1,0 +1,6 @@
+.{
+  "model": {
+    "type": "minecraft:model",
+    "model": "unseen_world:item/saberpard_spawn_egg"
+  }
+}

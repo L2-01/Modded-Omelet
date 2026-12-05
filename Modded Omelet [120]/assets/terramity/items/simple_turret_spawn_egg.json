@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "terramity:item/simple_turret_spawn_egg"
+  }
+}

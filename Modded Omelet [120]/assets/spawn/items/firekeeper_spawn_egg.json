@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "spawn:item/firekeeper_spawn_egg"
+  }
+}

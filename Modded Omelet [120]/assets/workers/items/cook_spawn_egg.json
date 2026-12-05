@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "workers:item/cook_spawn_egg"
+  }
+}

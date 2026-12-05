@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/spawn_egg",  
+  "textures": {
+    "egg": "the_great_outdoors:item/swell_shark_spawn_egg"
+  }
+}
